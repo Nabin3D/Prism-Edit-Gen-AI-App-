@@ -1,0 +1,5 @@
+{
+  "name": "Prism Edit AI",
+  "description": "A minimalist, glassmorphic AI image editor powered by Google Gemini. Upload images and transform them using natural language prompts.",
+  "requestFramePermissions": []
+}
